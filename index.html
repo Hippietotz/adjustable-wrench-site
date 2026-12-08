@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adjustable Wrench Mobile & Road Side LLC | Mobile Repair & Roadside in Northeast Ohio</title><meta name="description" content="Mobile auto repair, tire changes, jump starts, roadside assistance and winter winch-outs across Northeast Ohio. Call or text Alec at 330-931-7556.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+:root{--red:#ff2a2a;--blue:#1e90ff;--bg:#0a0b0f;--card:#13151c;--line:#232733;--text:#f2f4f8;--dim:#a3aab8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,11,15,.92);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{font-family:Inter,system-ui,sans-serif;font-weight:900;font-style:italic;font-size:22px;letter-spacing:.5px}
+.brand b{color:var(--red)} .brand span{color:var(--blue)}
+.navlinks{display:flex;gap:28px;align-items:center;font-size:15px;color:var(--dim)}
+.navlinks a{white-space:nowrap}.navlinks a:not(.btn){color:inherit;text-decoration:none}
+@media(max-width:1100px){.navlinks{gap:18px}.brand{font-size:19px}}.navlinks a:not(.btn):hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:12px;padding:14px 22px;text-decoration:none;color:#fff}
+.btn-red{background:linear-gradient(135deg,#ff3b3b,#c40000);box-shadow:0 8px 30px rgba(255,42,42,.35)}
+.btn-blue{background:transparent;border:2px solid var(--blue);color:#cfe6ff}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 20% 30%,rgba(255,42,42,.22),transparent 60%),radial-gradient(50% 60% at 85% 70%,rgba(30,144,255,.22),transparent 60%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:56px 28px 64px}
+.hero img{width:100%;border-radius:18px;display:block;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.pill{display:inline-block;border:1px solid rgba(255,42,42,.5);color:#ff9a9a;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+h1{font-family:Inter,system-ui,sans-serif;font-weight:900;font-size:54px;line-height:1.02;margin:18px 0 16px;letter-spacing:-1px}
+h1 em{font-style:italic;background:linear-gradient(90deg,#ff3b3b,#ff7a7a);-webkit-background-clip:text;color:transparent}
+h1 i{background:linear-gradient(90deg,#4aa8ff,#1e90ff);-webkit-background-clip:text;color:transparent}
+.lead{color:var(--dim);font-size:18px;line-height:1.6;max-width:520px}
+.ctas{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;margin-top:26px;color:var(--dim);font-size:14px;flex-wrap:wrap}
+.trust b{color:#fff}
+section{padding:72px 0}
+.kicker{color:var(--blue);font-weight:800;letter-spacing:2px;font-size:13px;text-transform:uppercase}
+h2{font-family:Inter,system-ui,sans-serif;font-weight:900;font-size:38px;margin:10px 0 30px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;position:relative;overflow:hidden}
+.svc:after{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:var(--c)}
+.ico{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--c);font-size:26px;margin-bottom:18px;box-shadow:0 0 22px color-mix(in srgb,var(--c) 45%,transparent)}
+.svc h3{font-size:19px;font-weight:900;margin-bottom:6px;text-transform:uppercase;font-style:italic}
+.svc p{color:var(--dim);font-size:15px;line-height:1.5}
+.band{background:linear-gradient(90deg,#1a0508,#0a0b0f 45%,#05101f);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:46px 28px;flex-wrap:wrap}
+.band .big{font-family:Inter,system-ui,sans-serif;font-weight:900;font-style:italic;font-size:36px}
+.band .big span{color:var(--blue)}
+.phone{font-family:Inter,system-ui,sans-serif;font-weight:900;font-size:44px;letter-spacing:1px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.step .n{font-size:40px;font-weight:900;font-style:italic;color:var(--red)}
+.step:nth-child(2) .n{color:#fff}.step:nth-child(3) .n{color:var(--blue)}
+.step h3{margin:6px 0 6px;font-size:19px}.step p{color:var(--dim);line-height:1.5;font-size:15px}
+.owner{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.owner .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px}
+.owner .card .row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.owner .card .row span{color:var(--dim)}
+.owner p{color:var(--dim);line-height:1.7;font-size:17px}
+.sig{font-family:"DejaVu Serif";font-style:italic;font-size:28px;color:#fff;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:30px 0 90px;color:var(--dim);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.callbar{position:fixed;left:0;right:0;bottom:0;display:none;gap:10px;padding:12px;background:rgba(10,11,15,.96);border-top:1px solid var(--line);z-index:9}
+.callbar a{flex:1;justify-content:center}
+.ribbon{background:var(--red);color:#fff;text-align:center;font-size:13px;font-weight:700;padding:7px}
+@media(max-width:820px){
+ .navlinks a:not(.btn){display:none}.navlinks .btn{padding:10px 14px;font-size:14px}
+ .brand{font-size:17px}
+ .hero .wrap{grid-template-columns:1fr;padding:28px 20px 40px}
+ h1{font-size:34px}.lead{font-size:16px}.hero img{order:-1}.navlinks .btn{white-space:nowrap}.pill{font-size:11px}
+ .grid,.how,.owner{grid-template-columns:1fr}
+ h2{font-size:30px}.band .big{font-size:28px}.phone{font-size:34px}
+ .callbar{display:flex}
+}
+.winter{position:relative;overflow:hidden;background:linear-gradient(180deg,#07111f 0%,#0a0b0f 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.winter:before{content:"";position:absolute;inset:0;background:radial-gradient(55% 60% at 80% 20%,rgba(120,190,255,.22),transparent 60%),radial-gradient(40% 50% at 10% 90%,rgba(255,42,42,.14),transparent 60%)}
+.winter .wrap{position:relative}
+.wgrid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.ice{display:inline-block;border:1px solid rgba(140,200,255,.55);color:#bfe1ff;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.winter h2{font-size:46px;line-height:1.05;margin:16px 0 14px}
+.winter h2 em{font-style:italic;background:linear-gradient(90deg,#9fd4ff,#1e90ff);-webkit-background-clip:text;color:transparent}
+.checks{list-style:none;margin:22px 0 26px;display:grid;gap:10px}
+.checks li{display:flex;gap:10px;font-size:16px;color:#dfe6f2}.checks li b{color:#fff}
+.checks li:before{content:"❄";color:#7cc4ff}
+.scene{border-radius:18px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.6);border:1px solid #1f3550}
+.tips{margin-top:38px;display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.tipbox{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.tipbox h3{font-size:19px;font-weight:900;font-style:italic;text-transform:uppercase;margin-bottom:12px}
+.tipbox ol{margin-left:20px;color:var(--dim);line-height:1.6;font-size:15px}.tipbox ol b{color:#fff}
+.quote{background:linear-gradient(135deg,#2a0508,#13151c);border:1px solid rgba(255,42,42,.4);border-radius:18px;padding:26px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.quote .q{font-size:15px;color:var(--dim);line-height:1.5}
+@media(max-width:820px){.wgrid,.tips{grid-template-columns:1fr}.winter h2{font-size:32px}.scene{order:-1}}
+</style></head><body>
+<nav><div class="wrap">
+ <div class="brand"><b>ADJUSTABLE</b> <span>WRENCH</span></div>
+ <div class="navlinks"><a href="#services">Services</a><a href="#winch">Winch-outs</a><a href="#how">How it works</a><a href="#about">About</a><a class="btn btn-red" href="tel:3309317556">📞 330-931-7556</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+ <div>
+  <span class="pill">● Mobile repair &amp; roadside · Northeast Ohio</span>
+  <h1>Stuck? <em>We come to you.</em><br><i>Keeping you moving.</i></h1>
+  <p class="lead">Mobile repairs, tire changes, jump starts and roadside help — right where you are. No tow to a shop, no waiting room. Just real help when you need it.</p>
+  <div class="ctas"><a class="btn btn-red" href="tel:3309317556">📞 Call now: 330-931-7556</a><a class="btn btn-blue" href="sms:3309317556">💬 Text Alec</a></div>
+  <div class="trust"><div>✔ <b>On-site</b> service</div><div>✔ <b>Owner-operated</b></div><div>✔ Local <b>LLC</b></div></div>
+ </div>
+ <img src="logo.jpg" alt="Adjustable Wrench logo">
+</div></header>
+
+<section id="services"><div class="wrap">
+ <div class="kicker">What we do</div><h2>Help on the spot</h2>
+ <div class="grid">
+  <div class="svc" style="--c:var(--red)"><div class="ico">🔧</div><h3>Mobile repairs</h3><p>On-site service at your home, work or roadside. We bring the tools.</p></div>
+  <div class="svc" style="--c:var(--blue)"><div class="ico">🛞</div><h3>Tire changes</h3><p>Flat? We'll swap it for your spare and get you rolling. Anywhere, anytime.</p></div>
+  <div class="svc" style="--c:var(--red)"><div class="ico">🔋</div><h3>Jump starts</h3><p>Dead battery on a cold morning? One call and we're on the way.</p></div>
+  <div class="svc" style="--c:var(--blue)"><div class="ico">🚚</div><h3>Roadside assistance</h3><p>Breakdowns, flat tires, lockouts and more. Real help, fast.</p></div>
+ </div>
+</div></section>
+
+<section class="winter" id="winch"><div class="wrap">
+ <div class="wgrid">
+  <div>
+   <span class="ice">❄ Winter rescue · Northeast Ohio</span>
+   <h2>Slid into a ditch?<br><em>We'll winch you out.</em></h2>
+   <p class="lead">Snow, ice and Ohio back roads don't mix. If your car or truck ends up off the road, Alec comes to you and pulls it back out with a winch. Usually no tow, no waiting on a big rig, and no long bill.</p>
+   <ul class="checks">
+    <li><span><b>Ditches, snowbanks &amp; icy shoulders</b>: cars, trucks and SUVs</span></li>
+    <li><span><b>Pulled out carefully</b> to protect your bumper and undercarriage</span></li>
+    <li><span><b>Quick check before you go</b>: tires, lights, anything knocked loose</span></li>
+   </ul>
+   <div class="ctas"><a class="btn btn-red" href="tel:3309317556">📞 Stuck? Call 330-931-7556</a><a class="btn btn-blue" href="sms:3309317556">💬 Text your location</a></div>
+  </div>
+  <div class="scene"><svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" width="100%" style="display:block">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a33"/><stop offset="1" stop-color="#23406b"/></linearGradient>
+<linearGradient id="sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef6ff"/><stop offset="1" stop-color="#b8cde6"/></linearGradient>
+<radialGradient id="beam" cx="0" cy="0.5" r="1"><stop offset="0" stop-color="#fff6c8" stop-opacity=".55"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></radialGradient>
+<linearGradient id="rd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4252"/><stop offset="1" stop-color="#262b36"/></linearGradient></defs>
+<rect width="600" height="400" fill="url(#sk)"/>
+<path d="M0 210 L80 170 L150 200 L230 150 L320 190 L400 140 L480 185 L600 150 L600 260 L0 260Z" fill="#162a47"/>
+<g fill="#0e1d33"><path d="M40 240 l16 -50 l16 50z"/><path d="M90 245 l20 -64 l20 64z"/><path d="M520 240 l18 -56 l18 56z"/><path d="M560 245 l14 -44 l14 44z"/></g>
+<path d="M0 250 L600 250 L600 400 L0 400Z" fill="url(#sn)"/>
+<path d="M250 268 L600 268 L600 318 L250 318 Z" fill="url(#rd)"/>
+<path d="M250 268 L600 268" stroke="#eef6ff" stroke-width="4"/><path d="M250 318 L600 318" stroke="#d7e5f5" stroke-width="4"/>
+<g stroke="#f2c14e" stroke-width="3" stroke-dasharray="18 14"><path d="M262 293 L600 293"/></g>
+<path d="M0 300 Q110 380 250 318 Q262 314 600 318 L600 400 L0 400Z" fill="#c9dbef"/><path d="M250 268 Q236 290 250 318" fill="#d7e5f5"/>
+<path d="M60 330 Q140 395 250 330" fill="none" stroke="#a9c1dd" stroke-width="3"/>
+<g transform="translate(150 322) rotate(-24)">
+ <rect x="-78" y="-24" width="156" height="34" rx="10" fill="#c81e2b"/>
+ <path d="M-46 -24 L-30 -50 L30 -50 L50 -24Z" fill="#a8121e"/>
+ <path d="M-36 -26 L-24 -45 L-2 -45 L-2 -26Z M4 -26 L4 -45 L26 -45 L40 -26Z" fill="#9fd0ff" opacity=".85"/>
+ <circle cx="-46" cy="12" r="15" fill="#151820"/><circle cx="-46" cy="12" r="6" fill="#6b7280"/>
+ <circle cx="46" cy="12" r="15" fill="#151820"/><circle cx="46" cy="12" r="6" fill="#6b7280"/>
+ <rect x="70" y="-18" width="10" height="7" rx="2" fill="#fff3b0"/>
+ <path d="M-80 4 Q-40 30 20 26 Q60 24 82 10 L82 22 L-82 22Z" fill="#eef6ff"/>
+</g>
+<g transform="translate(430 230)">
+ <path d="M-10 60 L-10 16 Q-8 6 4 4 L40 2 L58 -26 Q62 -32 72 -32 L118 -32 Q128 -32 130 -22 L132 4 L150 4 Q160 4 160 14 L160 60Z" fill="#1d4f91"/>
+ <path d="M66 -24 L118 -24 L120 -2 L54 -2Z" fill="#9fd0ff" opacity=".85"/>
+ <rect x="-22" y="34" width="16" height="22" rx="3" fill="#2b2f3a"/>
+ <rect x="-28" y="38" width="10" height="14" rx="2" fill="#444b59"/>
+ <circle cx="22" cy="62" r="20" fill="#151820"/><circle cx="22" cy="62" r="8" fill="#6b7280"/>
+ <circle cx="124" cy="62" r="20" fill="#151820"/><circle cx="124" cy="62" r="8" fill="#6b7280"/>
+ <rect x="-12" y="18" width="10" height="9" rx="2" fill="#fff6c8"/>
+ <rect x="140" y="-48" width="12" height="20" rx="3" fill="#ff2a2a"/><rect x="152" y="-48" width="12" height="20" rx="3" fill="#1e90ff"/>
+ <text x="72" y="40" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-weight="900" font-style="italic" font-size="13" fill="#fff">ADJUSTABLE <tspan fill="#ff6b6b">WRENCH</tspan></text>
+</g>
+<path d="M402 272 L-40 0" fill="none"/>
+<path d="M410 274 Q330 300 222 296" fill="none" stroke="#e7edf5" stroke-width="3"/>
+<path d="M410 274 Q330 300 222 296" fill="none" stroke="#1b1f29" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="222" cy="296" r="4" fill="#f2c14e"/>
+<path d="M418 250 L260 190 L260 300Z" fill="url(#beam)" opacity=".5"/>
+<circle cx="241" cy="155" r="1.2" fill="#fff" opacity="0.80"/><circle cx="490" cy="79" r="1.2" fill="#fff" opacity="0.44"/><circle cx="411" cy="281" r="2" fill="#fff" opacity="0.84"/><circle cx="60" cy="113" r="2" fill="#fff" opacity="0.55"/><circle cx="176" cy="54" r="2" fill="#fff" opacity="0.52"/><circle cx="26" cy="328" r="2" fill="#fff" opacity="0.84"/><circle cx="198" cy="84" r="2" fill="#fff" opacity="0.56"/><circle cx="381" cy="44" r="2" fill="#fff" opacity="0.77"/><circle cx="518" cy="127" r="1.6" fill="#fff" opacity="0.54"/><circle cx="286" cy="45" r="2" fill="#fff" opacity="0.40"/><circle cx="298" cy="293" r="2" fill="#fff" opacity="0.87"/><circle cx="520" cy="99" r="2.6" fill="#fff" opacity="0.63"/><circle cx="295" cy="220" r="2.6" fill="#fff" opacity="0.49"/><circle cx="312" cy="132" r="1.2" fill="#fff" opacity="0.44"/><circle cx="473" cy="320" r="2" fill="#fff" opacity="0.69"/><circle cx="482" cy="358" r="2" fill="#fff" opacity="0.48"/><circle cx="200" cy="34" r="2.6" fill="#fff" opacity="0.90"/><circle cx="451" cy="141" r="1.6" fill="#fff" opacity="0.60"/><circle cx="328" cy="324" r="1.6" fill="#fff" opacity="0.90"/><circle cx="103" cy="31" r="1.6" fill="#fff" opacity="0.55"/><circle cx="596" cy="315" r="1.6" fill="#fff" opacity="0.47"/><circle cx="181" cy="148" r="2.6" fill="#fff" opacity="0.41"/><circle cx="365" cy="357" r="1.2" fill="#fff" opacity="0.89"/><circle cx="292" cy="376" r="2" fill="#fff" opacity="0.41"/><circle cx="295" cy="164" r="1.6" fill="#fff" opacity="0.83"/><circle cx="420" cy="317" r="1.2" fill="#fff" opacity="0.56"/><circle cx="196" cy="227" r="2" fill="#fff" opacity="0.48"/><circle cx="390" cy="306" r="1.6" fill="#fff" opacity="0.58"/><circle cx="9" cy="186" r="1.2" fill="#fff" opacity="0.65"/><circle cx="373" cy="185" r="2" fill="#fff" opacity="0.71"/><circle cx="449" cy="106" r="2.6" fill="#fff" opacity="0.90"/><circle cx="116" cy="30" r="1.2" fill="#fff" opacity="0.43"/><circle cx="172" cy="304" r="1.6" fill="#fff" opacity="0.73"/><circle cx="559" cy="251" r="1.6" fill="#fff" opacity="0.58"/><circle cx="36" cy="62" r="2" fill="#fff" opacity="0.83"/><circle cx="419" cy="333" r="1.6" fill="#fff" opacity="0.66"/><circle cx="247" cy="224" r="2.6" fill="#fff" opacity="0.67"/><circle cx="224" cy="215" r="2.6" fill="#fff" opacity="0.54"/><circle cx="438" cy="110" r="2.6" fill="#fff" opacity="0.50"/><circle cx="37" cy="130" r="2" fill="#fff" opacity="0.53"/><circle cx="213" cy="395" r="1.6" fill="#fff" opacity="0.63"/><circle cx="267" cy="72" r="2" fill="#fff" opacity="0.43"/><circle cx="322" cy="289" r="1.2" fill="#fff" opacity="0.94"/><circle cx="412" cy="334" r="1.2" fill="#fff" opacity="0.67"/><circle cx="95" cy="220" r="1.6" fill="#fff" opacity="0.91"/><circle cx="586" cy="84" r="2" fill="#fff" opacity="0.56"/><circle cx="482" cy="328" r="2" fill="#fff" opacity="0.85"/><circle cx="540" cy="110" r="2" fill="#fff" opacity="0.59"/><circle cx="401" cy="254" r="1.2" fill="#fff" opacity="0.87"/><circle cx="286" cy="321" r="1.6" fill="#fff" opacity="0.42"/><circle cx="130" cy="392" r="2" fill="#fff" opacity="0.77"/><circle cx="61" cy="85" r="2.6" fill="#fff" opacity="0.71"/><circle cx="413" cy="199" r="1.6" fill="#fff" opacity="0.84"/><circle cx="216" cy="80" r="1.2" fill="#fff" opacity="0.74"/><circle cx="263" cy="59" r="2.6" fill="#fff" opacity="0.85"/><circle cx="390" cy="113" r="1.2" fill="#fff" opacity="0.88"/><circle cx="206" cy="82" r="2" fill="#fff" opacity="0.85"/><circle cx="575" cy="396" r="2.6" fill="#fff" opacity="0.90"/><circle cx="450" cy="13" r="1.2" fill="#fff" opacity="0.42"/><circle cx="115" cy="250" r="2" fill="#fff" opacity="0.73"/><circle cx="142" cy="21" r="2" fill="#fff" opacity="0.44"/><circle cx="535" cy="5" r="2" fill="#fff" opacity="0.86"/><circle cx="76" cy="43" r="2.6" fill="#fff" opacity="0.61"/><circle cx="318" cy="198" r="1.6" fill="#fff" opacity="0.82"/><circle cx="409" cy="48" r="1.2" fill="#fff" opacity="0.46"/><circle cx="374" cy="262" r="2.6" fill="#fff" opacity="0.63"/><circle cx="454" cy="34" r="1.6" fill="#fff" opacity="0.75"/><circle cx="490" cy="216" r="1.2" fill="#fff" opacity="0.84"/><circle cx="171" cy="190" r="1.6" fill="#fff" opacity="0.50"/><circle cx="152" cy="167" r="2.6" fill="#fff" opacity="0.87"/><circle cx="264" cy="277" r="1.2" fill="#fff" opacity="0.79"/><circle cx="5" cy="331" r="2" fill="#fff" opacity="0.47"/><circle cx="113" cy="249" r="2.6" fill="#fff" opacity="0.69"/><circle cx="533" cy="125" r="2.6" fill="#fff" opacity="0.87"/><circle cx="365" cy="117" r="1.6" fill="#fff" opacity="0.94"/><circle cx="1" cy="346" r="1.2" fill="#fff" opacity="0.74"/><circle cx="320" cy="278" r="2.6" fill="#fff" opacity="0.83"/><circle cx="581" cy="156" r="2.6" fill="#fff" opacity="0.74"/><circle cx="452" cy="200" r="1.6" fill="#fff" opacity="0.54"/><circle cx="370" cy="338" r="2" fill="#fff" opacity="0.47"/><circle cx="84" cy="310" r="1.6" fill="#fff" opacity="0.77"/><circle cx="181" cy="146" r="2" fill="#fff" opacity="0.51"/><circle cx="358" cy="345" r="1.2" fill="#fff" opacity="0.44"/><circle cx="183" cy="168" r="2" fill="#fff" opacity="0.58"/><circle cx="307" cy="11" r="1.2" fill="#fff" opacity="0.69"/><circle cx="90" cy="183" r="1.2" fill="#fff" opacity="0.49"/><circle cx="598" cy="253" r="1.2" fill="#fff" opacity="0.82"/><circle cx="119" cy="88" r="2.6" fill="#fff" opacity="0.77"/><circle cx="227" cy="316" r="2" fill="#fff" opacity="0.87"/><circle cx="415" cy="306" r="1.6" fill="#fff" opacity="0.89"/>
+</svg></div>
+ </div>
+ <div class="tips">
+  <div class="tipbox"><h3>❄ Stuck right now? While you wait:</h3>
+   <ol>
+    <li><b>Hazards on.</b> Help other drivers see you.</li>
+    <li><b>Stay in your vehicle</b> if it's safe, especially near traffic.</li>
+    <li><b>Clear snow from your tailpipe</b> before running the engine for heat.</li>
+    <li><b>Don't keep spinning the tires.</b> It digs you in deeper.</li>
+    <li><b>Text Alec your location:</b> a pin, mile marker or nearest crossroad.</li>
+   </ol></div>
+  <div class="quote"><div class="kicker">Pricing</div><div class="big" style="font-family:Inter;font-weight:900;font-size:26px">Call for a fast quote</div>
+   <div class="q">Price depends on how far off the road you are and how deep you're in. Alec will tell you up front, before he hooks up.</div>
+   <a class="btn btn-red" href="tel:3309317556">📞 330-931-7556</a></div>
+ </div>
+</div></section>
+<div class="band"><div class="wrap">
+ <div class="big">Real help. <span>When you need it.</span></div>
+ <a class="btn btn-red phone" href="tel:3309317556">📞 330-931-7556</a>
+</div></div>
+
+<section id="how"><div class="wrap">
+ <div class="kicker">How it works</div><h2>Three steps back on the road</h2>
+ <div class="how">
+  <div class="step"><div class="n">01</div><h3>Call or text</h3><p>Tell us where you are and what's going on with your vehicle.</p></div>
+  <div class="step"><div class="n">02</div><h3>We roll out</h3><p>Alec heads your way with the tools and parts to get it done.</p></div>
+  <div class="step"><div class="n">03</div><h3>You keep moving</h3><p>Fixed on the spot, so you can get back to your day.</p></div>
+ </div>
+</div></section>
+
+<section id="about" style="padding-top:10px"><div class="wrap owner">
+ <div class="card">
+  <div class="kicker" style="margin-bottom:10px">Contact</div>
+  <div class="row"><span>Owner</span><b>Alec Facemire</b></div>
+  <div class="row"><span>Phone</span><b>330-931-7556</b></div>
+  <div class="row"><span>Service area</span><b>Northeast Ohio</b></div>
+  <div class="row" style="border:0"><span>Hours</span><b>Call for availability</b></div>
+ </div>
+ <div>
+  <div class="kicker">Meet the owner</div><h2 style="margin-bottom:14px">Local, honest, on the way</h2>
+  <p>Adjustable Wrench Mobile and Road Side LLC is owner-operated by Alec Facemire. When you call, you talk to the guy who shows up — and he'll treat your vehicle like his own.</p>
+  <div class="sig">Alec Facemire</div>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><div>© 2026 Adjustable Wrench Mobile and Road Side LLC · Keeping You Moving</div><div>Website by <a href="https://spellworksdigital.net" style="color:inherit">Spellworks Digital</a></div></div></footer>
+<div class="callbar"><a class="btn btn-red" href="tel:3309317556">📞 Call</a><a class="btn btn-blue" href="sms:3309317556">💬 Text</a></div>
+</body></html>
